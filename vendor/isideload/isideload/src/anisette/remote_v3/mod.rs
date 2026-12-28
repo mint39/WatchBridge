@@ -23,7 +23,7 @@ use crate::util::plist::PlistDataExtract;
 use crate::util::storage::{SideloadingStorage, new_storage};
 use crate::{SideloadError, anisette::remote_v3::websocket::AppWebSocket};
 
-pub const ANISETTE_STATE_KEY: &str = "anisette_state";
+pub const ANISETTE_STATE_KEY: &str = "anisette_state_2";
 pub const DEFAULT_ANISETTE_V3_URL: &str = "https://new.ani.sidestore.io";
 
 /// Fixed service endpoints; URL construction performs no network access.
